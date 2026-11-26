@@ -1,4 +1,4 @@
-/* Pixyll: Typora's built-in Pixyll theme, rebuilt on Nib's tokens.
+/* Pixyll: Typora's built-in Pixyll theme, rebuilt on Orden's tokens.
 
    Written from the values in Typora's own themes/pixyll.css rather than copied
    from it. The theme is one idea: a heavy sans display over a light serif, set
@@ -7,18 +7,18 @@
    code as grey letters in a thin box with nothing behind it, and a table ruled
    across in the same ink as the words.
 
-   Typora sizes its headings at three window widths; Nib gives a theme one size,
-   so these are the ones a desktop window gets. Where else Nib keeps its own way
+   Typora sizes its headings at three window widths; Orden gives a theme one size,
+   so these are the ones a desktop window gets. Where else Orden keeps its own way
    is named in the rules below. */
 
 :root {
   --font-content: Merriweather, 'PT Serif', Georgia, 'Times New Roman', serif;
   /* The one theme of the three that names its own monospace, so this one sets
-     it and the other two leave Nib's alone. */
+     it and the other two leave Orden's alone. */
   --font-mono: Menlo, Monaco, Consolas, 'Courier New', monospace;
   --text-content: calc(17.5px * var(--zoom));
   --leading-content: 1.8;
-  /* 914px, the width the original sets, in Nib's rem of 15px. */
+  /* 914px, the width the original sets, in Orden's rem of 15px. */
   --measure: 60.9rem;
 }
 
@@ -82,7 +82,7 @@
   --md-char-color: #b4b4b4;
 }
 
-/* The display face. Lato, black, tight leading, and none of Nib's tracking:
+/* The display face. Lato, black, tight leading, and none of Orden's tracking:
    this is the half of the theme you see first. */
 #write h1,
 #write h2,

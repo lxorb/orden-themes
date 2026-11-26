@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /** No em dashes, anywhere in the registry.
  *
- *  Nib holds its own writing to this and the registry is written in the same
+ *  Orden holds its own writing to this and the registry is written in the same
  *  voice, so the rule is checked rather than remembered. A hyphen, a colon or a
  *  full stop says what an em dash was going to.
  *

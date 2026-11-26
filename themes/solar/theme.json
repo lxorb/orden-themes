@@ -1,7 +1,7 @@
 {
   "id": "solar",
   "name": "Solar",
-  "author": "Nib",
+  "author": "Orden",
   "version": "1.0.0",
   "description": "Solarized base tones with a blue accent and yellow highlights, in both schemes.",
   "tags": ["light", "dark", "solarized"],

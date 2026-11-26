@@ -1,9 +1,9 @@
-# nib-themes
+# orden-themes
 
-The theme registry behind Nib's theme store. Every theme the store lists lives
+The theme registry behind Orden's theme store. Every theme the store lists lives
 here, as two files: what the theme says about itself, and the colours it sets.
 
-A theme is a small stylesheet that overrides Nib's design tokens. It states
+A theme is a small stylesheet that overrides Orden's design tokens. It states
 colours and it states nothing else, so installing one cannot move a pane, hide
 the title bar, fetch a font from somebody's server, or run anything. The rules
 that make that true are in `tools/validate.mjs`, the app enforces the same ones
@@ -12,15 +12,15 @@ request.
 
 ## How the app reads it
 
-Nib does not talk to GitHub. It reads two URLs:
+Orden does not talk to GitHub. It reads two URLs:
 
 ```
-https://nibeditor.com/themes/index.json
-https://nibeditor.com/themes/<id>/theme.css
+https://orden.so/themes/index.json
+https://orden.so/themes/<id>/theme.css
 ```
 
 Those are an edge-cached proxy of this repository's files. The app gets one list
-and one stylesheet per install, both from a domain Nib controls, which keeps the
+and one stylesheet per install, both from a domain Orden controls, which keeps the
 store fast, keeps GitHub out of the reader's network traffic, and means the
 registry can move without shipping a new version of the app.
 
@@ -70,7 +70,7 @@ list and the reasoning behind both are in [CONTRIBUTING.md](CONTRIBUTING.md).
 ## Licence
 
 The scaffolding here, the tools and the documents, is AGPL-3.0-only, the same
-licence as Nib itself. See [LICENSE](LICENSE).
+licence as Orden itself. See [LICENSE](LICENSE).
 
 Each theme states its own licence in its `theme.json`, and that is the licence
 the theme is under. The ones in this repository are MIT or CC0-1.0.

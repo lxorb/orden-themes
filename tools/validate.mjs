@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /** What a theme in this registry is allowed to be.
  *
- *  Nib carries the same rules in `apps/desktop/src/lib/themes/validate.ts`, and
+ *  Orden carries the same rules in `apps/desktop/src/lib/themes/validate.ts`, and
  *  that copy is the one that matters on a reader's machine. What differs is the
  *  answer to a rule that breaks them. The app drops the rule, names it, and
  *  installs the rest, because somebody who has just clicked install is better
@@ -121,7 +121,7 @@ export const PROSE_PROPERTIES = new Set([
   'word-spacing',
 ])
 
-/** Every custom property Nib declares, taken from the `--*` names in
+/** Every custom property Orden declares, taken from the `--*` names in
  *  `packages/themes/src/tokens.css`: the shared scale in the first `:root`, the
  *  colours of the two schemes, and the Typora compatibility layer at the bottom
  *  of that file. The app does not check this list, because a token it does not
@@ -566,7 +566,7 @@ export function reviewCss(css) {
 
       if (token && !KNOWN_TOKENS.has(property)) {
         errors.push(
-          `${where}: ${property} is not a token Nib declares, so setting it would do nothing`,
+          `${where}: ${property} is not a token Orden declares, so setting it would do nothing`,
         )
         continue
       }

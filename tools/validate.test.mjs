@@ -34,7 +34,7 @@ import {
 const meta = (extra = {}) => ({
   id: 'demo',
   name: 'Demo',
-  author: 'Nib',
+  author: 'Orden',
   version: '1.0.0',
   description: 'A theme for a test.',
   tags: ['light'],
@@ -193,9 +193,9 @@ describe('a stylesheet the registry refuses', () => {
     refused('#write p { content: "x" }', 'may not set content')
   })
 
-  test('a token Nib does not declare, which would do nothing at all', () => {
-    refused("[data-theme='light'] { --acent: #b02e5a }", '--acent is not a token Nib declares')
-    refused("[data-theme='light'] { --BG: #fff }", '--BG is not a token Nib declares')
+  test('a token Orden does not declare, which would do nothing at all', () => {
+    refused("[data-theme='light'] { --acent: #b02e5a }", '--acent is not a token Orden declares')
+    refused("[data-theme='light'] { --BG: #fff }", '--BG is not a token Orden declares')
   })
 
   test('a value that reaches outside the stylesheet', () => {
@@ -321,7 +321,7 @@ describe('the metadata', () => {
   test('a name and an author are short and present', () => {
     assert.ok(about(reviewMeta(meta({ name: '' }), 'demo'), 'name is 0 characters'))
     assert.ok(about(reviewMeta(meta({ name: 'x'.repeat(41) }), 'demo'), 'name is 41 characters'))
-    assert.ok(about(reviewMeta(meta({ author: ' Nib' }), 'demo'), 'author has whitespace'))
+    assert.ok(about(reviewMeta(meta({ author: ' Orden' }), 'demo'), 'author has whitespace'))
     assert.ok(about(reviewMeta(meta({ author: 7 }), 'demo'), 'author is not a string'))
   })
 

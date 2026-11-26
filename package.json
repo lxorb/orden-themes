@@ -1,7 +1,7 @@
 {
   "private": true,
-  "name": "nib-themes",
-  "description": "The theme registry for Nib.",
+  "name": "orden-themes",
+  "description": "The theme registry for Orden.",
   "license": "AGPL-3.0-only",
   "type": "module",
   "scripts": {

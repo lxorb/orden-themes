@@ -2,7 +2,7 @@
 
 ## What a theme is
 
-Nib's colours all come from custom properties declared in
+Orden's colours all come from custom properties declared in
 `packages/themes/src/tokens.css`. A theme is a stylesheet that restates some of
 them. That is the whole mechanism: set `--bg`, and every surface painted with it
 changes, in the editor, the sidebar, the command palette and an exported page.
@@ -104,7 +104,7 @@ nobody can see and every measurement in it rescaled. Write two rules.
 
 ## The tokens
 
-Every token Nib declares, which is every token a theme may set. Setting one that
+Every token Orden declares, which is every token a theme may set. Setting one that
 does not exist is refused, because a typo like `--acent` is a theme that ships
 and then silently does nothing.
 
@@ -127,7 +127,7 @@ are what sits on it, and `--press` is one step deeper again, which means darker
 on a light theme and lighter on a dark one. `--accent-soft` fills, `--accent-line`
 outlines, and `--selection` is what the reader drags over their own words: all
 three are usually the accent at low alpha. The six canvas colours are the ones
-JSON Canvas names by number, in the spec's order, so a canvas coloured in Nib
+JSON Canvas names by number, in the spec's order, so a canvas coloured in Orden
 reads the same in another app that follows it.
 
 The four colours inside a code fence, also per scheme:
@@ -152,7 +152,7 @@ to end in a family that exists on the machine:
 --font-ui  --font-content  --font-mono  --monospace
 ```
 
-The compatibility layer, which is how a Typora theme drops into Nib. Each of
+The compatibility layer, which is how a Typora theme drops into Orden. Each of
 these already follows a colour above, so a theme normally leaves them alone:
 
 ```

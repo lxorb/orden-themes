@@ -1,4 +1,4 @@
-/* Newsprint: Typora's built-in Newsprint theme, rebuilt on Nib's tokens.
+/* Newsprint: Typora's built-in Newsprint theme, rebuilt on Orden's tokens.
 
    Written from the values in Typora's own themes/newsprint.css rather than
    copied from it: a warm grey paper at #f3f2ee, PT Serif at 16px on a 1.5
@@ -6,20 +6,20 @@
    quotes in italic behind a heavy bar, and table heads in capitals with no cell
    rules at all.
 
-   Where Nib keeps its own way, and says so in the rules below: no striped rows,
+   Where Orden keeps its own way, and says so in the rules below: no striped rows,
    because a theme may say how a row looks and not which rows; and the selection
    is a wash over the words rather than a slate block with the words reversed
-   out of it, because Nib gives a theme the colour behind a selection and not the
+   out of it, because Orden gives a theme the colour behind a selection and not the
    colour of the letters in one. */
 
 :root {
-  /* PT Serif is what Typora ships inside the theme folder. A Nib theme may not
+  /* PT Serif is what Typora ships inside the theme folder. A Orden theme may not
      fetch a font, so the name is asked for and the transitional serifs a machine
      already has stand behind it. */
   --font-content: 'PT Serif', Charter, Georgia, 'Times New Roman', Times, serif;
   --text-content: calc(16px * var(--zoom));
   --leading-content: 1.5;
-  /* 40em of the original's 16px text, which is 640px, in Nib's rem of 15px. */
+  /* 40em of the original's 16px text, which is 640px, in Orden's rem of 15px. */
   --measure: 42.7rem;
 }
 

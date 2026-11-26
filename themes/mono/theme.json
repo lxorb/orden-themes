@@ -1,7 +1,7 @@
 {
   "id": "mono",
   "name": "Mono",
-  "author": "Nib",
+  "author": "Orden",
   "version": "1.0.0",
   "description": "Grey all the way down, including the accent and the canvas colours.",
   "tags": ["light", "dark", "monochrome"],

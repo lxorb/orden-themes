@@ -1,4 +1,4 @@
-/* GitHub, in both schemes, on Nib's tokens.
+/* GitHub, in both schemes, on Orden's tokens.
 
    Every colour here is one GitHub serves. They were read out of Primer's own
    primitives - the light and dark theme tokens in primer/primitives - and then
@@ -11,8 +11,8 @@
    ground under code, the quarter-em quote bar, ruled table cells, and headings
    at 600 rather than bold.
 
-   Two places where Nib keeps its own way, both named in the rules below: the
-   chrome around the words stays in Nib's font and shapes, and the table has no
+   Two places where Orden keeps its own way, both named in the rules below: the
+   chrome around the words stays in Orden's font and shapes, and the table has no
    striped rows, because a theme may say how a row looks and not which rows.
 
    Readability, measured against `--bg`: light text 15.8:1, dark 17.5:1; muted
@@ -29,7 +29,7 @@
   --text-content: calc(16px * var(--zoom));
   --leading-content: 1.5;
   /* Wide, the way a README is, without going all the way to the 1012px
-     container: 860px in Nib's rem of 15px. */
+     container: 860px in Orden's rem of 15px. */
   --measure: 57.3rem;
 }
 

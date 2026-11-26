@@ -56,7 +56,7 @@
   color-scheme: dark;
 
   /* base03 and base02, then three steps the original palette does not have,
-     because Nib stacks more surfaces than a terminal does. */
+     because Orden stacks more surfaces than a terminal does. */
   --bg: #002b36;
   --surface: #073642;
   --surface-2: #0e4451;

@@ -1,10 +1,10 @@
 {
-  "generated": "2026-10-13",
+  "generated": "2026-11-26",
   "themes": [
     {
       "id": "github",
       "name": "GitHub",
-      "author": "Nib",
+      "author": "Orden",
       "version": "2.0.0",
       "description": "GitHub's own light and dark, out of Primer: blue links, ruled headings and its code greys.",
       "tags": [
@@ -107,7 +107,7 @@
     {
       "id": "graphite",
       "name": "Graphite",
-      "author": "Nib",
+      "author": "Orden",
       "version": "1.0.0",
       "description": "Near neutral greys with a cool steel blue accent, for working at night.",
       "tags": [
@@ -163,7 +163,7 @@
     {
       "id": "mono",
       "name": "Mono",
-      "author": "Nib",
+      "author": "Orden",
       "version": "1.0.0",
       "description": "Grey all the way down, including the accent and the canvas colours.",
       "tags": [
@@ -254,7 +254,7 @@
     {
       "id": "newsprint",
       "name": "Newsprint",
-      "author": "Nib",
+      "author": "Orden",
       "version": "1.0.0",
       "description": "After Typora's Newsprint theme: PT Serif on grey paper, a ruled masthead and italic quotes.",
       "tags": [
@@ -318,7 +318,7 @@
     {
       "id": "pixyll",
       "name": "Pixyll",
-      "author": "Nib",
+      "author": "Orden",
       "version": "1.0.0",
       "description": "After Typora's Pixyll theme: heavy Lato headings over a large light serif, black on white.",
       "tags": [
@@ -472,7 +472,7 @@
     {
       "id": "solar",
       "name": "Solar",
-      "author": "Nib",
+      "author": "Orden",
       "version": "1.0.0",
       "description": "Solarized base tones with a blue accent and yellow highlights, in both schemes.",
       "tags": [
