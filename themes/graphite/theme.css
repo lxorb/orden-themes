@@ -1,7 +1,45 @@
-/* Graphite: a dark theme with almost no hue in it. The surfaces are neutral
+/* Graphite: almost no hue in it, in light and in dark. The surfaces are neutral
    greys with the faintest blue cast, and the only colour that carries any
-   weight is a steel blue accent. Written for people who find Orden's own violet
-   too loud at night. */
+   weight is the accent the reader picks, so it sets none of its own. */
+
+[data-theme='light'] {
+  color-scheme: light;
+
+  --bg: #f7f8f9;
+  --surface: #eff1f3;
+  --surface-2: #e6e9ec;
+  --surface-3: #dcdfe3;
+  --press: #cfd3d8;
+
+  --line: #e1e4e7;
+  --line-strong: #c9ced3;
+
+  --muted: #636a71;
+  --muted-strong: #474d53;
+  --text: #1d2023;
+  --text-strong: #0b0c0e;
+
+  --danger: #c4383d;
+  --success: #24774f;
+
+  --canvas-1: #c4453f;
+  --canvas-2: #b8732c;
+  --canvas-3: #a39331;
+  --canvas-4: #3f8f55;
+  --canvas-5: #2c8f8c;
+  --canvas-6: #5e62b5;
+  --canvas-dot: #d6d9dd;
+
+  --scrollbar: #c4c9ce;
+  --scrollbar-hover: #a7adb3;
+
+  --shadow-sm: 0 1px 2px rgb(20 24 28 / 0.08);
+  --shadow-md: 0 8px 24px -6px rgb(20 24 28 / 0.14);
+  --shadow-lg: 0 24px 64px -12px rgb(20 24 28 / 0.2);
+
+  --callout-note: #456f90;
+  --callout-warning: #9c7430;
+}
 
 [data-theme='dark'] {
   color-scheme: dark;
@@ -19,13 +57,6 @@
   --muted-strong: #a2aab2;
   --text: #dfe3e7;
   --text-strong: #f4f6f8;
-
-  --accent: #6f9ec4;
-  --accent-hover: #81aed1;
-  --accent-press: #5c8cb3;
-  --accent-soft: rgb(111 158 196 / 0.16);
-  --accent-line: rgb(111 158 196 / 0.44);
-  --selection: rgb(111 158 196 / 0.3);
 
   --danger: #e0666a;
   --success: #5fbf90;
@@ -49,8 +80,4 @@
 
   --callout-note: #7aa7cc;
   --callout-warning: #c9a15f;
-
-  /* The accent is light enough that white on it is unreadable, so what sits on
-     the accent is the background instead. */
-  --search-select-text-color: #16181a;
 }

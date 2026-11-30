@@ -2,10 +2,10 @@
   "id": "graphite",
   "name": "Graphite",
   "author": "Orden",
-  "version": "1.0.0",
-  "description": "Near neutral greys with a cool steel blue accent, for working at night.",
-  "tags": ["dark", "grey", "neutral"],
+  "version": "2.0.0",
+  "description": "Near neutral greys with the faintest blue cast, light and dark, and the accent the reader picks.",
+  "tags": ["light", "dark", "grey", "neutral"],
   "licence": "MIT",
-  "variants": ["dark"],
-  "updated": "2026-09-07"
+  "variants": ["light", "dark"],
+  "updated": "2026-11-30"
 }
